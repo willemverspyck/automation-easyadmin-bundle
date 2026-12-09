@@ -20,8 +20,8 @@
     "require": {
         "php": "^8.4",
         "easycorp/easyadmin-bundle": "^5",
-        "spyck/automation-bundle": "dev-main",
-        "spyck/easyadmin-extension": "dev-main",
+        "spyck/automation-bundle": "^1",
+        "spyck/easyadmin-extension": "^1",
         "symfony/http-foundation": "^7.4|^8.1"
     },
     "require-dev": {
